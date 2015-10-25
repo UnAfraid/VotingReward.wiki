@@ -30,5 +30,6 @@ Total time: 0.738 secs
 [sts] Time taken: 0 min, 0 sec
 [sts] -----------------------------------------------------
 ```
+Same for DataPack project.
 
 And you are ready to build and deploy!
