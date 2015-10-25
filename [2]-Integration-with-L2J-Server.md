@@ -1,3 +1,5 @@
+Make sure you've installed the plugin mentioned here https://github.com/UnAfraid/VotingReward/wiki/%5B1%5D-Project-setup
+
 In order to integrate the voting reward API with L2J Server:
 * Build the Voting Reward API.
 * Extract **VotingRewardL2jInterface.zip** and copy the files over project
