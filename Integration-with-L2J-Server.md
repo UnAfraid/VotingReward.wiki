@@ -1,0 +1,32 @@
+In order to integrate the voting reward API with L2J Server:
+* Build the Voting Reward API.
+* Extract **VotingRewardL2jInterface.zip** and copy the files over project
+* Files from L2J_Server goes to the core project, L2J_DataPack to datapack project
+* Refresh gradle projects by hitting Ctrl + F5 on each of the projects.
+
+You must see this:
+```
+[sts] -----------------------------------------------------
+[sts] Starting Gradle build for the following tasks: 
+[sts]      :L2J_Server:cleanEclipse
+[sts]      :L2J_Server:eclipse
+[sts] -----------------------------------------------------
+:L2J_Server:cleanEclipseClasspath
+:L2J_Server:cleanEclipseJdt
+:L2J_Server:cleanEclipseProject
+:L2J_Server:cleanEclipse
+:L2J_Server:eclipseClasspath
+:L2J_Server:eclipseJdt
+:L2J_Server:eclipseProject
+:L2J_Server:eclipse
+
+BUILD SUCCESSFUL
+
+Total time: 0.738 secs
+[sts] -----------------------------------------------------
+[sts] Build finished succesfully!
+[sts] Time taken: 0 min, 0 sec
+[sts] -----------------------------------------------------
+```
+
+And you are ready to build and deploy!
