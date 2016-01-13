@@ -32,8 +32,4 @@ Total time: 0.738 secs
 ```
 Same for DataPack project.
 
-Make sure you've copied the contents of the Zips, you should have on core project those libs:
-
-![](http://i.imgur.com/zpuNU4A.png)
-
 And you are ready to build and deploy!
